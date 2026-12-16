@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 - unreleased
+## 0.1.0 - 2026-12-16
 
 - Availability assertions: `assert_available_before`, `find_violations`
   (naive datetimes rejected, equality at the cutoff allowed).
